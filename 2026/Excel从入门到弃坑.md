@@ -92,6 +92,20 @@ cover:	https://github.com/choomoray/choomoray_blog_image_cloud/blob/main/2026/Ex
 
 ## 数据验证
 
+在`数据`选项卡中可以找到`数据验证`，可在输入时作出提示，并在输入完成后对其进行验证
+
+![数据验证给出输入提示输入的数据](https://github.com/choomoray/choomoray_blog_image_cloud/blob/main/2026/Excel%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E5%BC%83%E5%9D%91/%E6%95%B0%E6%8D%AE%E9%AA%8C%E8%AF%81%E7%BB%99%E5%87%BA%E8%BE%93%E5%85%A5%E6%8F%90%E7%A4%BA%E8%BE%93%E5%85%A5%E7%9A%84%E6%95%B0%E6%8D%AE.webp?raw=true)
+
+
+
+
+
+
+
+
+
+
+
 
 
 ----
