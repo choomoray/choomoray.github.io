@@ -1529,22 +1529,30 @@ nav:
   fixed: false # fixed navigation bar
 
 # Menu 目錄
-menu:   
-  代码||fas fa-window-restore:
-    STM32标准库: /2024/12/12/2024/2024-12-12%20STM32标准库/STM32标准库/ || fas fa-microchip
+menu:
+  代码||fa-solid fa-terminal:
+    STM32标准库: /2024/12/12/2024/2024-12-12%20STM32标准库/STM32标准库/ || fa-solid fa-microchip
 
-  网站||fas fa-home:
-    博客: /2024/11/26/2024/2024-11-26%20静态博客Hexo的搭建与使用/静态博客_Hexo_的搭建与使用/ || fas fa-edit
-    标签: /tags/ || fas fa-tags
-    分类: /categories/ || fas fa-folder-open
-    时间轴: /archives/ || fas fa-ellipsis-v
-  
+  网站||fa-solid fa-house:
+    博客: /2024/11/26/2024/2024-11-26%20静态博客Hexo的搭建与使用/静态博客_Hexo_的搭建与使用/ || fa-solid fa-pen-to-square
+    标签: /tags/ || fa-solid fa-tags
+    分类: /categories/ || fa-solid fa-folder-open
+    时间轴: /archives/ || fa-solid fa-clock-rotate-left
 
-  我||fas fa-user-circle:
-    日志: /diary/ || fas fa-calendar
-    收藏: /backup/link/ || fas fa-link
-    五笔: /2024/11/29/2024/2024-11-30%20五笔练习/五笔练习/ || fas fa-pencil-square
+  我||fa-solid fa-circle-user:
+    日志: /diary/ || fa-solid fa-calendar
+    收藏: /backup/link/ || fa-solid fa-link
+    五笔: /2024/11/29/2024/2024-11-30%20五笔练习/五笔练习/ || fa-solid fa-keyboard
 ```
+
+{% note info %}
+图标写法已适配 Font Awesome 7：`fa-solid`（实心）、`fa-regular`（描边）、`fa-brands`（品牌）。
+旧写法 `fas fa-xxx`、`fa fa-xxx` 会自动转换，例如 `fa fa-photo` 会被修正为 `fa-solid fa-image`。
+如果要用 Iconify、Lucide、Material Symbols 等其他矢量图，可把 SVG 放到 `source/img/icons/`，
+再写成 `svg:/img/icons/xxx.svg`，图标会自动内联并跟随文字颜色。
+同级菜单会自动按 A-Z 排序（汉字按拼音参与排序），数字开头的条目排在最后，other / 其它 / 其他 固定最后。
+需要置顶时，在名称前加 `【置顶】`（或 `【pin】`）；多个置顶项之间仍按 A-Z / 拼音排序。
+{% endnote %}
 
 ### 侧边栏
 
@@ -1851,9 +1859,13 @@ instantpage: true
 lazyload:
   enable: true
   field: site # site/post
-  placeholder: /img/加载图片.gif # 加载出图片前的占位符
+  placeholder: /img/loading/bars-scale.svg # 加载占位动画（SVG Spinners: bars-scale）
   blur: true	# 模糊加载效果
 ```
+
+{% note info %}
+占位图使用 SVG 时，主题会以 `object-fit: scale-down` 显示：容器较小时等比缩小，容器较大时保持 48px，不会随图片区拉伸变形。
+{% endnote %}
 
 
 
